@@ -83,7 +83,27 @@
       "whatsapp": { "ca": "WhatsApp 636 79 62 07", "es": "WhatsApp 636 79 62 07" },
       "avisLegal": { "ca": "Avís legal", "es": "Aviso legal" },
       "privacitat": { "ca": "Privacitat", "es": "Privacidad" },
-      "cookies": { "ca": "Cookies", "es": "Cookies" }
+      "cookies": { "ca": "Cookies", "es": "Cookies" },
+      "configurarCookies": { "ca": "Configurar cookies", "es": "Configurar cookies" }
+    },
+    "cookies": {
+      "titol": { "ca": "Aquest web utilitza cookies", "es": "Esta web utiliza cookies" },
+      "text": { "ca": "Faig servir cookies tècniques pròpies, necessàries perquè el web funcioni i, amb el teu permís, cookies analítiques per millorar-lo. Pots acceptar-les totes, rebutjar-les o configurar-les. Tens més informació a la", "es": "Uso cookies técnicas propias, necesarias para que la web funcione y, con tu permiso, cookies analíticas para mejorarla. Puedes aceptarlas todas, rechazarlas o configurarlas. Tienes más información en la" },
+      "enllacPolitica": { "ca": "política de cookies", "es": "política de cookies" },
+      "acceptar": { "ca": "Acceptar-ho tot", "es": "Aceptar todo" },
+      "rebutjar": { "ca": "Rebutjar-ho tot", "es": "Rechazar todo" },
+      "configurar": { "ca": "Configurar", "es": "Configurar" },
+      "preferencies": { "ca": "Preferències de cookies", "es": "Preferencias de cookies" },
+      "introPreferencies": { "ca": "Gestiona el teu consentiment per categories. Les cookies tècniques són necessàries i sempre estan actives. Pots activar o desactivar la resta i canviar la teva decisió quan vulguis.", "es": "Gestiona tu consentimiento por categorías. Las cookies técnicas son necesarias y están siempre activas. Puedes activar o desactivar el resto y cambiar tu decisión cuando quieras." },
+      "desar": { "ca": "Desar preferències", "es": "Guardar preferencias" },
+      "sempreActives": { "ca": "Sempre actives", "es": "Siempre activas" },
+      "necessariesTitol": { "ca": "Tècniques (necessàries)", "es": "Técnicas (necesarias)" },
+      "necessariesText": { "ca": "Imprescindibles perquè el web funcioni. Recorden la teva decisió sobre les cookies i protegeixen el web contra bots (Cloudflare). No es poden desactivar.", "es": "Imprescindibles para que la web funcione. Recuerdan tu decisión sobre las cookies y protegen la web frente a bots (Cloudflare). No se pueden desactivar." },
+      "analitiquesTitol": { "ca": "Analítiques", "es": "Analíticas" },
+      "analitiquesText": { "ca": "M’ajuden a entendre de manera anònima i agregada com s’utilitza el web per poder millorar-lo. No s’activen sense el teu permís.", "es": "Me ayudan a entender de forma anónima y agregada cómo se usa la web para poder mejorarla. No se activan sin tu permiso." },
+      "marquetingTitol": { "ca": "Màrqueting", "es": "Marketing" },
+      "marquetingText": { "ca": "Permeten mostrar-te contingut i comunicacions més rellevants. No s’activen sense el teu permís.", "es": "Permiten mostrarte contenido y comunicaciones más relevantes. No se activan sin tu permiso." },
+      "tancar": { "ca": "Tancar", "es": "Cerrar" }
     },
     "mapa": {
       "aria": { "ca": "Veure Fisio Vall del Corb a Google Maps", "es": "Ver Fisio Vall del Corb en Google Maps" },

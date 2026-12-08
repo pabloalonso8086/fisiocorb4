@@ -3,95 +3,59 @@ titol: "Política de cookies"
 descripcio: "Información sobre el uso de cookies en la web de Fisio Vall del Corb."
 ---
 
-Responsable: OSCAR GONZALEZ MASANA\
-Finalidad y uso de cookies: Recopilar información que ayuda a optimizar la visita del usuario.\
-Base jurídica del uso de cookies: por consentimiento del usuario, pues, el usuario puede permitir su uso o rechazarlo, o cambiar su configuración siempre que lo desee.\
-Destinatarios del tratamiento de datos a través del uso de cookies: según su tipología, se cederán a Google Analytics, Twitter.com\
-Plazo de conservación de los datos obtenidos a través del uso de cookies: el mínimo indispensable de acuerdo a su finalidad.
+*Última actualización: 8 de diciembre de 2026.*
 
-Para más información puede acceder a nuestra política de privacidad
+Esta política explica qué cookies y tecnologías de almacenamiento similares utiliza la web **www.fisiocorb.cat**, para qué sirven y cómo puedes gestionarlas, en cumplimiento del artículo 22.2 de la Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE), y del Reglamento (UE) 2016/679 (RGPD).
 
-OSCAR GONZÁLEZ MASANA (FISION DEL VALLE DE CORB), a través de este documento, recoge su Política de recogida y tratamiento de cookies, en cumplimiento de lo dispuesto en el artículo 22.2 de la Ley 34/2002, de 11 de julio, de servicios de la Sociedad de la Información y de Comercio Electrónico (LSSICE).
+## RESPONSABLE
 
-Las cookies se almacenan en el equipo terminal del usuario (ordenador o dispositivo móvil) y recopilan información al visitar la página web www.fisiocorb.cat, con el fin de mejorar la usabilidad de las mismas, conocer los hábitos o necesidades de navegación de los usuarios para poder adaptarse a los mismos, así como obtener información con fines estadísticos.
+**Óscar González Masana** (Fisio Vall del Corb), titular de la web www.fisiocorb.cat.\
+Para más información sobre cómo se tratan los datos personales, consulta la [política de privacidad](/es/politica-de-privacidad/).
 
-La presente Política de Cookies será de aplicación a aquellos usuarios que voluntariamente visiten las páginas web de Oscar González Masana, y accedan a las herramientas que la entidad pone a disposición de sus clientes para gestionar sus servicios, o utilizan cualquier otro servicio presente en el sitio web que implique la comunicación de datos a la entidad, o el acceso a datos por la entidad, para.
+## QUÉ SON LAS COOKIES
 
-Oscar González Masana, informa a los usuarios de sus páginas web, de la existencia de cookies y pone a su disposición la presente Política con el fin de informarles sobre el uso y objeto de las mismas. Continuar la navegación a través de sus páginas supone el conocimiento y aceptación de la presente Política por parte de estos usuarios.
+Las cookies son pequeños archivos que una web guarda en tu navegador (ordenador, móvil o tableta) cuando la visitas. Existen tecnologías parecidas, como el almacenamiento local del navegador (*localStorage*), que sirven para lo mismo y que esta política también incluye.
 
-## TIPO DE COOKIES
+Según su finalidad, pueden ser:
 
-### Clasificadas por su titularidad
+- **Técnicas o necesarias:** imprescindibles para que la web funcione o para prestar un servicio que has solicitado expresamente. Están exentas de consentimiento.
+- **Analíticas:** permiten medir de forma agregada cómo se usa la web para mejorarla. Requieren tu consentimiento.
+- **De marketing o publicidad:** permiten mostrarte contenidos o anuncios según tu perfil de navegación. Requieren tu consentimiento.
 
-- Cookies propias : enviadas y gestionadas directamente por la entidad.
-- Cookies de terceros : enviadas y gestionadas por un tercero ajeno a la entidad, de manera anónima, con el fin de realizar estudios estadísticos de navegación por las páginas web de la entidad.
+## COOKIES QUE UTILIZA ESTA WEB
 
-### Clasificadas por su finalidad
+Actualmente, **esta web solo utiliza cookies técnicas**, que no requieren consentimiento: las propias para recordar tu decisión sobre las cookies y una de Cloudflare, el proveedor de alojamiento, para proteger la web frente al tráfico automatizado (bots). No utiliza cookies analíticas ni de marketing, y no incrusta contenidos externos (vídeos, mapas o redes sociales) que puedan instalarlas.
 
-- Cookies técnicas y/o de personalización : facilitan la navegación, al identificar la sesión, permitir el acceso a herramientas de acceso restringido, además de configurar a medida las opciones disponibles. Posibilitan la prestación del servicio previamente solicitado por el usuario.
-- Cookies de análisis y/o publicidad : permiten conocer el número de visitas recibidas en las diferentes secciones de las páginas web, los hábitos y tendencias de sus usuarios y en consecuencia, poder mejorar la navegación y el servicio ofrecido por la entidad (fundamentalmente, Google Analytics), así como gestionar los espacios publicitarios incluidos en la página web visitada por el usuario. Recoge datos de forma anónima con el fin de obtener perfiles de navegación de los usuarios.
-- Cookies de redes sociales externas : se utilizan para que los visitantes puedan interactuar con el contenido de diferentes plataformas sociales (facebook, youtube, twitter, linkedIn, etc..) y que se generen únicamente para los usuarios de estas redes sociales. Las condiciones de utilización de estas cookies y la información recopilada se regula por la política de privacidad de la plataforma social correspondiente.
-
-### Clasificadas por su duración
-
-- Cookies de sesión : recaban y almacenan los datos mientras el usuario accede a la página web.
-- Cookies persistentes : recaban y almacenan los datos en el terminal del usuario durante un período de tiempo variable en función de cual sea la finalidad para la que han sido utilizadas.
-
-## DESACTIVACIÓN Y ELIMINACIÓN DE COOKIES
-
-Tienes la opción de permitir, bloquear o eliminar las cookies instaladas en tu equipo mediante la configuración de las opciones del navegador en su equipo. Al desactivar las cookies, algunos de los servicios disponibles podrían dejar de estar operativos. La forma de desactivar las cookies es diferente para cada navegador, pero normalmente se puede realizar desde el menú Herramientas u Opciones. También se puede consultar el menú de Ayuda del navegador en el que puedes encontrar instrucciones. El usuario podrá en cualquier momento elegir qué cookies desea que funcionen en este sitio web. Puede usted permitir, bloquear o eliminar las cookies instaladas en su equipo mediante la configuración de las opciones del navegador instalado en su ordenador:
-
-• Microsoft Internet Explorer o Microsoft Edge: http://windows.microsoft.com/es-es/windows-vista/Block-or-allow-cookies\
-• Mozilla Firefox: http://support.mozilla.org/es/kb/impedir-que-los-sitios-web-guarden-sus-preferencia\
-• Chrome: https://support.google.com/chrome/answer/95647\
-• Safari: https://safari.helpmax.net/es/privacidad-y-seguridad/como-gestionar-las-cookies/\
-• Opera: http://help.opera.com/Linux/10.60/es-ES/cookies.html
-
-Además, también puede gestionar el almacén de cookies en su navegador a través de herramientas como las siguientes:
-
-• Ghostery: www.ghostery.com/\
-• Your online choices: www.youronlinechoices.com/es/
-
-Las cookies que están siendo utilizadas en este portal web www.fisiocorb.cat, del que es titular Oscar González Masana, así como su tipología y función:
-
-Declaración de cookies actualizada por última vez el 16/12/2022 por Cookiebot :
-
-### Necesario (3)
-
-Las cookies necesarias ayudan a realizar una página web utilizable activando funciones básicas como la navegación en la página y el acceso a áreas seguras de la página web. La página web no puede funcionar adecuadamente sin estas cookies.
-
-<table><thead><tr><th>Nombre</th><th>Proveedor</th><th>Propósito</th><th>Caducidad</th><th>Tipo</th></tr></thead><tbody>
-<tr><td>CONSIENTE [x2]</td><td>play.google.com, youtube.com</td><td>Utilizada para detectar si el visitante ha aceptado la categoría de marketing en el banner de cookies. Esta cookie es necesaria para que la web cumpla con el RGPD.</td><td>2 años</td><td>HTTP Cookie</td></tr>
-<tr><td>CookieConsent</td><td>cookiebot.com</td><td>Almacena el estado de consentimiento de cookies del usuario para el dominio actual</td><td>1 año</td><td>HTTP Cookie</td></tr>
+<table><thead><tr><th>Nombre</th><th>Titular</th><th>Tipo</th><th>Finalidad</th><th>Duración</th></tr></thead><tbody>
+<tr><td>fc_consent</td><td>Propia (fisiocorb.cat)</td><td>Cookie HTTP · técnica</td><td>Recuerda tu decisión sobre las cookies (qué categorías has aceptado o rechazado) para no volver a preguntártela en cada página.</td><td>180 días</td></tr>
+<tr><td>cookie-consent</td><td>Propia (fisiocorb.cat)</td><td>Almacenamiento local · técnica</td><td>Guarda la misma decisión y la fecha en que la tomaste.</td><td>180 días</td></tr>
+<tr><td>__cf_bm</td><td>Cloudflare (alojamiento de la web, en el dominio fisiocorb.cat)</td><td>Cookie HTTP · técnica</td><td>Distingue el tráfico humano del tráfico automatizado (bots) para proteger la web frente a ataques y abusos. No se utiliza para hacerte seguimiento ni para publicidad.</td><td>30 minutos</td></tr>
 </tbody></table>
 
-### Estadística (1)
+Pasados 180 días, tu decisión caduca y la web te la vuelve a pedir.
 
-Las cookies estadísticas ayudan a los propietarios de páginas web a comprender cómo interactúan los visitantes con las páginas web reuniendo y proporcionando información de forma anónima.
+Las cookies propias no se comunican a terceros ni sirven para identificarte. La cookie `__cf_bm` la gestiona Cloudflare, Inc. como encargado del tratamiento del servicio de alojamiento; puedes consultar los detalles en su política de cookies: https://www.cloudflare.com/cookie-policy/
 
-<table><thead><tr><th>Nombre</th><th>Proveedor</th><th>Propósito</th><th>Caducidad</th><th>Tipo</th></tr></thead><tbody>
-<tr><td>pll_language</td><td>fisiocorb.cat</td><td>Esta cookie se utiliza para determinar el idioma favorito del visitante y configura el idioma correspondientemente en el sitio web, si es posible.</td><td>1 año</td><td>HTTP Cookie</td></tr>
-</tbody></table>
+El idioma de la web no se guarda en ninguna cookie: depende de la dirección de la página que visitas.
 
-### Marketing (11)
+Si en el futuro se incorporan cookies analíticas o de marketing, se actualizará esta política y **nunca se activarán sin tu consentimiento previo**, que podrás dar o rechazar por categorías desde el aviso de cookies.
 
-Las cookies de marketing se utilizan para rastrear a los visitantes en las páginas web. La intención es mostrar anuncios relevantes y atractivos para el usuario individual, y por tanto, más valiosos para los editores y terceros anunciantes.
+## ENLACES A WEBS DE TERCEROS
 
-<table><thead><tr><th>Nombre</th><th>Proveedor</th><th>Propósito</th><th>Caducidad</th><th>Tipo</th></tr></thead><tbody>
-<tr><td>_fbp</td><td>connect.facebook.net</td><td>Utilizada por Facebook para proporcionar una serie de productos publicitarios como subes en tiempo real de terceros anunciantes.</td><td>3 meses</td><td>HTTP Cookie</td></tr>
-<tr><td>VISITOR_INFO1_LIVE</td><td>youtube.com</td><td>Intenta calcular el ancho de banda del usuario en páginas con vídeos de YouTube integrados.</td><td>179 días</td><td>HTTP Cookie</td></tr>
-<tr><td>YSC</td><td>youtube.com</td><td>Registra una identificación única para mantener estadísticas de qué vídeos de YouTube ha visto el usuario.</td><td>Sesión</td><td>HTTP Cookie</td></tr>
-<tr><td>ytidb::LAST_RESULT_ENTRY_KEY</td><td>youtube.com</td><td>Registra las preferencias del reproductor de vídeo del usuario al ver vídeos incrustados de YouTube</td><td>Persistente</td><td>HTML Local Storage</td></tr>
-<tr><td>yt-remote-cast-available</td><td>youtube.com</td><td>Registra las preferencias del reproductor de vídeo del usuario al ver vídeos incrustados de YouTube</td><td>Sesión</td><td>HTML Local Storage</td></tr>
-<tr><td>yt-remote-cast-installed</td><td>youtube.com</td><td>Registra las preferencias del reproductor de vídeo del usuario al ver vídeos incrustados de YouTube</td><td>Sesión</td><td>HTML Local Storage</td></tr>
-<tr><td>yt-remote-connected-devices</td><td>youtube.com</td><td>Registra las preferencias del reproductor de vídeo del usuario al ver vídeos incrustados de YouTube</td><td>Persistente</td><td>HTML Local Storage</td></tr>
-<tr><td>yt-remote-device-id</td><td>youtube.com</td><td>Registra las preferencias del reproductor de vídeo del usuario al ver vídeos incrustados de YouTube</td><td>Persistente</td><td>HTML Local Storage</td></tr>
-<tr><td>yt-remote-fast-check-period</td><td>youtube.com</td><td>Registra las preferencias del reproductor de vídeo del usuario al ver vídeos incrustados de YouTube</td><td>Sesión</td><td>HTML Local Storage</td></tr>
-<tr><td>yt-remote-session-app</td><td>youtube.com</td><td>Registra las preferencias del reproductor de vídeo del usuario al ver vídeos incrustados de YouTube</td><td>Sesión</td><td>HTML Local Storage</td></tr>
-<tr><td>yt-remote-session-name</td><td>youtube.com</td><td>Registra las preferencias del reproductor de vídeo del usuario al ver vídeos incrustados de YouTube</td><td>Sesión</td><td>HTML Local Storage</td></tr>
-</tbody></table>
+La web contiene enlaces a servicios externos como WhatsApp, Google Maps, las reseñas de Google o vídeos de YouTube. Estos enlaces no instalan ninguna cookie mientras navegas por www.fisiocorb.cat. Si haces clic, pasarás a la web del tercero, que puede usar sus propias cookies de acuerdo con su política:
 
-El tiempo de conservación de las cookies dependerá del tipo de que se trate y será siempre el mínimo indispensable para cumplir su finalidad.
+- WhatsApp (Meta): https://www.whatsapp.com/legal/privacy-policy
+- Google (Maps, reseñas, YouTube): https://policies.google.com/technologies/cookies
 
-En cualquier caso, los usuarios pueden configurar su navegador, de forma que se desactive o bloquee la recepción de todas o algunas de las cookies. El no desear recibir estas cookies no constituye un impedimento para poder acceder a la información de los sitios web de Oscar González Masana aunque el uso de algunos servicios podrá ser limitado. Si otorgado el consentimiento para la recepción de cookies, se desea retirar éste, se eliminarán aquellas almacenadas en el equipo del usuario, a través de las opciones de los diferentes navegadores.
+## CÓMO GESTIONAR O RETIRAR EL CONSENTIMIENTO
 
+Puedes cambiar tu decisión en cualquier momento desde <a href="#" data-cookie-settings>Configurar cookies</a> (también en el pie de todas las páginas). Retirar el consentimiento es tan fácil como darlo.
+
+También puedes permitir, bloquear o borrar las cookies y el almacenamiento local desde la configuración del navegador. Si los borras, la web te volverá a preguntar tu decisión en la próxima visita:
+
+- Google Chrome: https://support.google.com/chrome/answer/95647
+- Mozilla Firefox: https://support.mozilla.org/kb/clear-cookies-and-site-data-firefox
+- Safari: https://support.apple.com/guide/safari/sfri11471/mac
+- Microsoft Edge: https://support.microsoft.com/microsoft-edge/63947406-40ac-c3b8-57b9-2a946a29ae09
+
+Bloquear las cookies técnicas puede hacer que la web te vuelva a mostrar el aviso en cada visita, pero no te impedirá consultar sus contenidos.

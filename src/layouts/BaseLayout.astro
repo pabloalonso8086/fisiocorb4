@@ -3,6 +3,7 @@ import "../styles/global.css";
 import { ClientRouter } from "astro:transitions";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import AvisCookies from "../components/AvisCookies.astro";
 import { negoci, type Lang } from "../i18n";
 
 interface Props {
@@ -64,6 +65,7 @@ const ogImage = image.startsWith("http") ? image : site + image;
       <slot />
     </main>
     <Footer lang={lang} alternates={alternates} />
+    <AvisCookies lang={lang} />
 
     <script>
       const reduce = () => matchMedia("(prefers-reduced-motion: reduce)").matches;

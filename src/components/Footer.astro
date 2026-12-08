@@ -52,6 +52,7 @@ const legal = [
     {nav.map((l) => <a href={l.href} class="inline-flex min-h-11 items-center !text-white no-underline hover:underline">{l.label}</a>)}
     <a href={negoci.whatsapp} target="_blank" rel="noopener" class="inline-flex min-h-11 items-center !text-groc no-underline hover:underline">{t("comu.peu.whatsapp")}</a>
     {legal.map((l) => <a href={l.href} class="inline-flex min-h-11 items-center !text-mute no-underline hover:underline">{l.label}</a>)}
+    <button type="button" data-cookie-settings class="inline-flex min-h-11 cursor-pointer items-center text-mute hover:underline">{t("comu.peu.configurarCookies")}</button>
     <span class="inline-flex min-h-11 items-center gap-3 !text-mute">
       <a href={alternates.ca} hreflang="ca" lang="ca" data-astro-reload class:list={["no-underline hover:underline", lang === "ca" ? "!text-white" : "!text-mute"]}>Català</a>
       <span aria-hidden="true">·</span>
