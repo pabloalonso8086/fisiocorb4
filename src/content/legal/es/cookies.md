@@ -1,9 +1,9 @@
 ---
 titol: "Política de cookies"
-descripcio: "Información sobre el uso de cookies en la web de Fisio Vall del Corb."
+descripcio: "Información sobre el uso de cookies y estadísticas en la web de Fisio Vall del Corb."
 ---
 
-*Última actualización: 8 de diciembre de 2026.*
+*Última actualización: 9 de diciembre de 2026.*
 
 Esta política explica qué cookies y tecnologías de almacenamiento similares utiliza la web **www.fisiocorb.cat**, para qué sirven y cómo puedes gestionarlas, en cumplimiento del artículo 22.2 de la Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE), y del Reglamento (UE) 2016/679 (RGPD).
 
@@ -16,29 +16,28 @@ Para más información sobre cómo se tratan los datos personales, consulta la [
 
 Las cookies son pequeños archivos que una web guarda en tu navegador (ordenador, móvil o tableta) cuando la visitas. Existen tecnologías parecidas, como el almacenamiento local del navegador (*localStorage*), que sirven para lo mismo y que esta política también incluye.
 
-Según su finalidad, pueden ser:
-
-- **Técnicas o necesarias:** imprescindibles para que la web funcione o para prestar un servicio que has solicitado expresamente. Están exentas de consentimiento.
-- **Analíticas:** permiten medir de forma agregada cómo se usa la web para mejorarla. Requieren tu consentimiento.
-- **De marketing o publicidad:** permiten mostrarte contenidos o anuncios según tu perfil de navegación. Requieren tu consentimiento.
-
 ## COOKIES QUE UTILIZA ESTA WEB
 
-Actualmente, **esta web solo utiliza cookies técnicas**, que no requieren consentimiento: las propias para recordar tu decisión sobre las cookies y una de Cloudflare, el proveedor de alojamiento, para proteger la web frente al tráfico automatizado (bots). No utiliza cookies analíticas ni de marketing, y no incrusta contenidos externos (vídeos, mapas o redes sociales) que puedan instalarlas.
+**Esta web solo utiliza cookies técnicas**, imprescindibles para que funcione y exentas de consentimiento: una propia para recordar que ya has leído el aviso de cookies y una de Cloudflare, el proveedor de alojamiento, para proteger la web frente al tráfico automatizado (bots). No utiliza cookies publicitarias, de seguimiento ni de redes sociales, y no incrusta contenidos externos (vídeos, mapas o redes sociales) que puedan instalarlas.
 
 <table><thead><tr><th>Nombre</th><th>Titular</th><th>Tipo</th><th>Finalidad</th><th>Duración</th></tr></thead><tbody>
-<tr><td>fc_consent</td><td>Propia (fisiocorb.cat)</td><td>Cookie HTTP · técnica</td><td>Recuerda tu decisión sobre las cookies (qué categorías has aceptado o rechazado) para no volver a preguntártela en cada página.</td><td>180 días</td></tr>
-<tr><td>cookie-consent</td><td>Propia (fisiocorb.cat)</td><td>Almacenamiento local · técnica</td><td>Guarda la misma decisión y la fecha en que la tomaste.</td><td>180 días</td></tr>
+<tr><td>cookie-consent</td><td>Propia (fisiocorb.cat)</td><td>Almacenamiento local · técnica</td><td>Recuerda que ya has leído el aviso de cookies, para no volver a mostrártelo en cada página.</td><td>180 días</td></tr>
 <tr><td>__cf_bm</td><td>Cloudflare (alojamiento de la web, en el dominio fisiocorb.cat)</td><td>Cookie HTTP · técnica</td><td>Distingue el tráfico humano del tráfico automatizado (bots) para proteger la web frente a ataques y abusos. No se utiliza para hacerte seguimiento ni para publicidad.</td><td>30 minutos</td></tr>
 </tbody></table>
 
-Pasados 180 días, tu decisión caduca y la web te la vuelve a pedir.
+Pasados 180 días, la web te vuelve a mostrar el aviso.
 
-Las cookies propias no se comunican a terceros ni sirven para identificarte. La cookie `__cf_bm` la gestiona Cloudflare, Inc. como encargado del tratamiento del servicio de alojamiento; puedes consultar los detalles en su política de cookies: https://www.cloudflare.com/cookie-policy/
+El almacenamiento propio no se comunica a terceros ni sirve para identificarte. La cookie `__cf_bm` la gestiona Cloudflare, Inc. como encargado del tratamiento del servicio de alojamiento; puedes consultar los detalles en su política de cookies: https://www.cloudflare.com/cookie-policy/
 
 El idioma de la web no se guarda en ninguna cookie: depende de la dirección de la página que visitas.
 
-Si en el futuro se incorporan cookies analíticas o de marketing, se actualizará esta política y **nunca se activarán sin tu consentimiento previo**, que podrás dar o rechazar por categorías desde el aviso de cookies.
+## ESTADÍSTICAS ANÓNIMAS DE VISITAS
+
+Para saber de forma agregada cómo se usa la web y mejorarla, Cloudflare puede recoger **estadísticas anónimas de visitas**: páginas vistas, país de procedencia, tipo de navegador y dispositivo, página de la que vienes o tiempos de carga. Estos datos se obtienen de las peticiones que llegan al servidor o mediante un pequeño script de medición (Cloudflare Web Analytics).
+
+Estas estadísticas **no usan cookies ni guardan nada en tu dispositivo**, no crean un perfil tuyo, no te siguen por otras webs y no se utilizan para publicidad. Solo se consultan en forma de cifras agregadas. Más información: https://www.cloudflare.com/web-analytics/ y https://www.cloudflare.com/privacypolicy/
+
+Si en el futuro se incorporan cookies analíticas, publicitarias o de cualquier otro tipo que requiera consentimiento, se actualizará esta política y **nunca se activarán sin tu consentimiento previo**.
 
 ## ENLACES A WEBS DE TERCEROS
 
@@ -47,11 +46,9 @@ La web contiene enlaces a servicios externos como WhatsApp, Google Maps, las res
 - WhatsApp (Meta): https://www.whatsapp.com/legal/privacy-policy
 - Google (Maps, reseñas, YouTube): https://policies.google.com/technologies/cookies
 
-## CÓMO GESTIONAR O RETIRAR EL CONSENTIMIENTO
+## CÓMO GESTIONAR LAS COOKIES
 
-Puedes cambiar tu decisión en cualquier momento desde <a href="#" data-cookie-settings>Configurar cookies</a> (también en el pie de todas las páginas). Retirar el consentimiento es tan fácil como darlo.
-
-También puedes permitir, bloquear o borrar las cookies y el almacenamiento local desde la configuración del navegador. Si los borras, la web te volverá a preguntar tu decisión en la próxima visita:
+Puedes permitir, bloquear o borrar las cookies y el almacenamiento local desde la configuración del navegador. Si los borras, la web te volverá a mostrar el aviso en la próxima visita:
 
 - Google Chrome: https://support.google.com/chrome/answer/95647
 - Mozilla Firefox: https://support.mozilla.org/kb/clear-cookies-and-site-data-firefox

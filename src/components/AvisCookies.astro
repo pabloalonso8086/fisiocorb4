@@ -1,16 +1,15 @@
 ---
 /**
- * Avís de cookies en dues capes (AEPD / LSSI-CE art. 22.2):
- *  1. Bàner informatiu amb «Acceptar-ho tot», «Rebutjar-ho tot» (igual de visible) i «Configurar».
- *  2. Finestra de preferències per categories (tècniques sempre actives; analítiques i màrqueting opcionals).
+ * Avís informatiu de cookies.
+ *
+ * El web només fa servir cookies tècniques (exemptes de consentiment, art. 22.2 LSSI-CE) i,
+ * segons la configuració de Cloudflare, estadístiques anònimes sense cookies. Per això no hi ha
+ * categories ni interruptors: només s'informa i es demana que l'usuari tanqui l'avís.
  *
  * Els textos són a textos.json → comu.cookies.
- * Es pot tornar a obrir des de qualsevol element amb [data-cookie-settings] (p. ex. el peu de pàgina)
- * o amb window.openCookiePreferences().
  *
- * Per bloquejar un script fins que hi hagi consentiment:
- *   <script type="text/plain" data-consent="analytics" src="..."></script>
- * (o data-consent="marketing"). S'executa només quan l'usuari accepta aquella categoria.
+ * Si algun dia s'afegeixen cookies analítiques o de màrqueting, caldrà tornar a un avís amb
+ * consentiment per categories (acceptar / rebutjar / configurar) abans d'activar-les.
  */
 import { useT, type Lang } from "../i18n";
 
@@ -18,26 +17,14 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const { t, r } = useT(lang);
 
-const categories = [
-  { id: "necessary", title: t("comu.cookies.necessariesTitol"), desc: t("comu.cookies.necessariesText"), locked: true },
-  { id: "analytics", title: t("comu.cookies.analitiquesTitol"), desc: t("comu.cookies.analitiquesText"), locked: false },
-  { id: "marketing", title: t("comu.cookies.marquetingTitol"), desc: t("comu.cookies.marquetingText"), locked: false },
-] as const;
-
-const btnBase = "btn inline-flex min-h-12 flex-1 items-center justify-center px-5 py-3 text-[16px] font-bold no-underline";
-const btnFosc = `${btnBase} bg-btn !text-white`;
-const btnContorn = `${btnBase} border-2 border-ink bg-white !text-ink`;
-const btnGroc = `${btnBase} bg-groc !text-ink`;
+const btn = "btn inline-flex min-h-12 w-full items-center justify-center bg-btn px-5 py-3 text-[16px] font-bold !text-white no-underline";
 ---
-<div data-cookie-consent transition:persist={`avis-cookies-${lang}`}>
-  <!-- Primera capa: bàner informatiu -->
+<div data-cookie-notice transition:persist={`avis-cookies-${lang}`}>
   <div
     data-cc-banner
     hidden
-    role="dialog"
-    aria-modal="false"
+    role="region"
     aria-labelledby="cc-banner-title"
-    aria-describedby="cc-banner-desc"
     class="fixed inset-x-3 bottom-[88px] z-[60] sm:left-6 sm:right-auto sm:max-w-[460px] lg:bottom-7 lg:left-7"
   >
     <div class="overflow-hidden rounded-md border border-line bg-white shadow-[0_14px_40px_rgba(20,20,20,.18)]">
@@ -52,91 +39,27 @@ const btnGroc = `${btnBase} bg-groc !text-ink`;
           </span>
           <div class="min-w-0">
             <h2 id="cc-banner-title" class="h-display text-[19px] text-ink">{t("comu.cookies.titol")}</h2>
-            <p id="cc-banner-desc" class="mt-2 text-[16px] leading-relaxed text-ink-soft">
+            <p class="mt-2 text-[16px] leading-relaxed text-ink-soft">
               {t("comu.cookies.text")}{" "}
               <a href={r("cookies")} class="cc-link">{t("comu.cookies.enllacPolitica")}</a>.
             </p>
           </div>
         </div>
 
-        <div class="mt-5 flex flex-col gap-2.5 sm:flex-row">
-          <!-- Rebutjar ha de ser tan visible i fàcil com acceptar (criteri AEPD) -->
-          <button type="button" data-cc-reject class:list={[btnContorn, "order-2 sm:order-1"]}>{t("comu.cookies.rebutjar")}</button>
-          <button type="button" data-cc-accept class:list={[btnFosc, "order-1 sm:order-2"]}>{t("comu.cookies.acceptar")}</button>
+        <div class="mt-5">
+          <button type="button" data-cc-ok class={btn}>{t("comu.cookies.entesos")}</button>
         </div>
-        <button type="button" data-cc-configure class="mt-2 inline-flex min-h-11 w-full items-center justify-center text-[16px] font-semibold text-ink-soft underline decoration-groc decoration-2 underline-offset-4 hover:text-ink">
-          {t("comu.cookies.configurar")}
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Segona capa: preferències per categories -->
-  <div
-    data-cc-modal
-    hidden
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="cc-pref-title"
-    class="fixed inset-0 z-[70] flex items-end justify-center sm:items-center sm:p-4"
-  >
-    <div data-cc-overlay class="absolute inset-0 bg-ink/60 backdrop-blur-[2px]"></div>
-    <div data-cc-panel tabindex="-1" class="relative flex max-h-[92vh] w-full flex-col overflow-hidden rounded-t-md bg-paper shadow-[0_20px_60px_rgba(20,20,20,.3)] outline-none sm:max-w-[560px] sm:rounded-md">
-      <div class="h-1 w-full flex-none bg-groc"></div>
-      <div class="flex items-center justify-between gap-4 border-b border-line px-5 py-4 sm:px-6">
-        <h2 id="cc-pref-title" class="h-display text-[22px] text-ink">{t("comu.cookies.preferencies")}</h2>
-        <button type="button" data-cc-close aria-label={t("comu.cookies.tancar")} class="grid size-11 flex-none place-items-center rounded-md text-ink transition-colors hover:bg-sand">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
-        </button>
-      </div>
-
-      <div class="overflow-y-auto px-5 py-5 sm:px-6">
-        <p class="text-[16px] leading-relaxed text-ink-soft">{t("comu.cookies.introPreferencies")}</p>
-        <div class="mt-5 space-y-3">
-          {categories.map((cat) => (
-            <div class="rounded-md border border-line bg-white p-4">
-              <div class="flex items-start justify-between gap-4">
-                <div class="min-w-0">
-                  <h3 class="font-display text-[16px] font-bold text-ink">{cat.title}</h3>
-                  <p class="mt-1 text-[15px] leading-relaxed text-ink-soft">{cat.desc}</p>
-                </div>
-                {cat.locked ? (
-                  <span class="flex-none rounded-md bg-groc px-2.5 py-1 text-[13px] font-bold text-ink">{t("comu.cookies.sempreActives")}</span>
-                ) : (
-                  <label class="cc-switch flex-none">
-                    <input type="checkbox" id={`cc-${cat.id}`} data-cc-category={cat.id} class="sr-only" />
-                    <span class="cc-track" aria-hidden="true"><span class="cc-thumb"></span></span>
-                    <span class="sr-only">{cat.title}</span>
-                  </label>
-                )}
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-
-      <div class="flex flex-col gap-2.5 border-t border-line px-5 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:flex-row sm:px-6">
-        <button type="button" data-cc-reject class={btnContorn}>{t("comu.cookies.rebutjar")}</button>
-        <button type="button" data-cc-save class={btnGroc}>{t("comu.cookies.desar")}</button>
-        <button type="button" data-cc-accept class={btnFosc}>{t("comu.cookies.acceptar")}</button>
       </div>
     </div>
   </div>
 </div>
 
 <style>
-  /* Entrada i sortida del bàner i de la finestra */
-  [data-cc-banner],
-  [data-cc-panel],
-  [data-cc-overlay] {
+  [data-cc-banner] {
+    opacity: 0; transform: translateY(1rem);
     transition: opacity .3s ease, transform .3s cubic-bezier(.2,.7,.2,1);
   }
-  [data-cc-banner] { opacity: 0; transform: translateY(1rem); }
   [data-cc-banner][data-open="true"] { opacity: 1; transform: none; }
-  [data-cc-overlay] { opacity: 0; }
-  [data-cc-panel] { opacity: 0; transform: translateY(1.5rem); }
-  [data-cc-modal][data-open="true"] [data-cc-overlay] { opacity: 1; }
-  [data-cc-modal][data-open="true"] [data-cc-panel] { opacity: 1; transform: none; }
 
   /* Enllaç a la política, amb el mateix subratllat groc que els textos llargs */
   .cc-link {
@@ -144,167 +67,50 @@ const btnGroc = `${btnBase} bg-groc !text-ink`;
     text-decoration-thickness: 3px; text-underline-offset: 3px;
   }
 
-  /* Interruptor */
-  .cc-switch { display: inline-flex; align-items: center; cursor: pointer; }
-  .cc-track {
-    position: relative; display: block; width: 3rem; height: 1.625rem; border-radius: 9999px;
-    background: var(--color-line); transition: background-color .2s ease;
-  }
-  .cc-thumb {
-    position: absolute; top: .1875rem; left: .1875rem; width: 1.25rem; height: 1.25rem; border-radius: 9999px;
-    background: #fff; box-shadow: 0 1px 3px rgb(20 20 20 / .25);
-    transition: transform .2s ease, background-color .2s ease;
-  }
-  .cc-switch input:checked + .cc-track { background: var(--color-btn); }
-  .cc-switch input:checked + .cc-track .cc-thumb { transform: translateX(1.375rem); background: var(--color-groc); }
-  .cc-switch input:focus-visible + .cc-track { outline: 3px solid var(--color-groc); outline-offset: 3px; }
-
   @media (prefers-reduced-motion: reduce) {
-    [data-cc-banner], [data-cc-panel], [data-cc-overlay], .cc-track, .cc-thumb { transition: none; }
-    [data-cc-banner], [data-cc-panel] { transform: none !important; }
+    [data-cc-banner] { transition: none; transform: none !important; }
   }
 </style>
 
 <script>
-  // Les cookies tècniques són sempre actives i estan exemptes de consentiment (art. 22.2 LSSI-CE).
-  // Les analítiques i de màrqueting requereixen consentiment explícit i estan desactivades per defecte.
-  type Consent = { v: number; necessary: true; analytics: boolean; marketing: boolean; ts: number };
-  type Category = "analytics" | "marketing";
-
+  // Només es recorda que l'avís s'ha llegit (emmagatzematge local, tècnic).
   const STORAGE_KEY = "cookie-consent";
-  const COOKIE_NAME = "fc_consent";
-  const COOKIE_MAX_AGE = 60 * 60 * 24 * 180; // 180 dies (en segons)
-  const CONSENT_TTL_MS = COOKIE_MAX_AGE * 1000; // la decisió caduca als 180 dies i es torna a preguntar
-  const VERSION = 1;
-  const CATEGORIES: Category[] = ["analytics", "marketing"];
+  const TTL_MS = 1000 * 60 * 60 * 24 * 180; // 180 dies: després es torna a mostrar l'avís
+  const OLD_COOKIE = "fc_consent"; // versions anteriors de l'avís: s'esborra si encara hi és
 
-  function readConsent(): Consent | null {
+  function seen(): boolean {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
-      if (!raw) return null;
+      if (!raw) return false;
       const parsed = JSON.parse(raw);
-      if (!parsed || parsed.v !== VERSION) return null;
-      if (typeof parsed.ts !== "number" || Date.now() - parsed.ts > CONSENT_TTL_MS) {
-        // Decisió caducada: s'esborra perquè el bàner torni a aparèixer.
-        localStorage.removeItem(STORAGE_KEY);
-        document.cookie = `${COOKIE_NAME}=; path=/; max-age=0; SameSite=Lax`;
-        return null;
-      }
-      return parsed;
-    } catch {
-      return null;
-    }
-  }
-
-  function persist(analytics: boolean, marketing: boolean): Consent {
-    const consent: Consent = { v: VERSION, necessary: true, analytics, marketing, ts: Date.now() };
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(consent)); } catch {}
-    try {
-      document.cookie = `${COOKIE_NAME}=${analytics ? 1 : 0}${marketing ? 1 : 0}; path=/; max-age=${COOKIE_MAX_AGE}; SameSite=Lax`;
+      if (typeof parsed?.ts === "number" && Date.now() - parsed.ts <= TTL_MS) return true;
+      localStorage.removeItem(STORAGE_KEY);
     } catch {}
-    return consent;
+    return false;
   }
 
-  // Activa els scripts «aparcats» (type="text/plain" + data-consent="analytics|marketing")
-  // de les categories acceptades.
-  function activateParkedScripts(consent: Consent) {
-    for (const category of CATEGORIES) {
-      if (!consent[category]) continue;
-      document.querySelectorAll<HTMLScriptElement>(`script[type="text/plain"][data-consent="${category}"]`).forEach((parked) => {
-        const real = document.createElement("script");
-        for (const attr of Array.from(parked.attributes)) {
-          if (attr.name === "type" || attr.name === "data-consent") continue;
-          real.setAttribute(attr.name, attr.value);
-        }
-        if (parked.src) real.src = parked.src;
-        else real.text = parked.textContent || "";
-        parked.replaceWith(real);
-      });
+  function markSeen() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ v: 2, ts: Date.now() })); } catch {}
+  }
+
+  try {
+    if (document.cookie.split("; ").some((c) => c.startsWith(`${OLD_COOKIE}=`))) {
+      document.cookie = `${OLD_COOKIE}=; path=/; max-age=0; SameSite=Lax`;
     }
-  }
-
-  function applyConsent(consent: Consent) {
-    activateParkedScripts(consent);
-    (window as any).fcConsent = consent;
-    window.dispatchEvent(new CustomEvent("cookieconsent:change", { detail: consent }));
-  }
+  } catch {}
 
   // L'element té transition:persist, de manera que es manté entre navegacions (ClientRouter)
   // i aquest script només s'executa una vegada.
-  const root = document.querySelector<HTMLElement>("[data-cookie-consent]");
-  if (root) {
+  const root = document.querySelector<HTMLElement>("[data-cookie-notice]");
+  if (root && !seen()) {
     const banner = root.querySelector<HTMLElement>("[data-cc-banner]")!;
-    const modal = root.querySelector<HTMLElement>("[data-cc-modal]")!;
-    const panel = modal.querySelector<HTMLElement>("[data-cc-panel]")!;
-    const input = (c: Category) => root.querySelector<HTMLInputElement>(`[data-cc-category="${c}"]`);
-    let lastFocused: HTMLElement | null = null;
+    banner.hidden = false;
+    requestAnimationFrame(() => banner.setAttribute("data-open", "true"));
 
-    const showBanner = () => {
-      banner.hidden = false;
-      requestAnimationFrame(() => banner.setAttribute("data-open", "true"));
-    };
-    const hideBanner = () => {
+    root.querySelector("[data-cc-ok]")?.addEventListener("click", () => {
+      markSeen();
       banner.setAttribute("data-open", "false");
       window.setTimeout(() => { banner.hidden = true; }, 300);
-    };
-
-    const openModal = () => {
-      const current = readConsent();
-      for (const c of CATEGORIES) { const i = input(c); if (i) i.checked = current ? current[c] : false; }
-      lastFocused = document.activeElement as HTMLElement | null;
-      if (!banner.hidden) hideBanner();
-      modal.hidden = false;
-      document.body.style.overflow = "hidden";
-      requestAnimationFrame(() => { modal.setAttribute("data-open", "true"); panel.focus(); });
-    };
-    const hideModal = () => {
-      modal.setAttribute("data-open", "false");
-      document.body.style.overflow = "";
-      window.setTimeout(() => { modal.hidden = true; }, 300);
-    };
-    const closeModal = () => {
-      hideModal();
-      lastFocused?.focus?.();
-      // Si es tanca sense decidir, el bàner torna a aparèixer: cal una decisió explícita.
-      if (!readConsent()) showBanner();
-    };
-
-    const finish = (analytics: boolean, marketing: boolean) => {
-      applyConsent(persist(analytics, marketing));
-      if (!modal.hidden) hideModal();
-      if (!banner.hidden) hideBanner();
-    };
-
-    root.querySelectorAll("[data-cc-accept]").forEach((b) => b.addEventListener("click", () => finish(true, true)));
-    root.querySelectorAll("[data-cc-reject]").forEach((b) => b.addEventListener("click", () => finish(false, false)));
-    root.querySelector("[data-cc-save]")?.addEventListener("click", () =>
-      finish(!!input("analytics")?.checked, !!input("marketing")?.checked));
-    root.querySelector("[data-cc-configure]")?.addEventListener("click", openModal);
-    root.querySelector("[data-cc-close]")?.addEventListener("click", closeModal);
-    modal.querySelector("[data-cc-overlay]")?.addEventListener("click", closeModal);
-
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && !modal.hidden) closeModal();
-    });
-
-    // Delegació: el peu es renova a cada navegació, però el listener queda al document.
-    document.addEventListener("click", (e) => {
-      const trigger = (e.target as Element | null)?.closest?.("[data-cookie-settings]");
-      if (!trigger) return;
-      e.preventDefault();
-      openModal();
-    });
-    (window as any).openCookiePreferences = openModal;
-
-    // Inici: si ja hi ha decisió, s'aplica; si no, es mostra el bàner.
-    const existing = readConsent();
-    if (existing) applyConsent(existing);
-    else showBanner();
-
-    // A cada pàgina nova (ClientRouter), activa els scripts aparcats que pugui portar.
-    document.addEventListener("astro:page-load", () => {
-      const c = readConsent();
-      if (c) activateParkedScripts(c);
     });
   }
 </script>
