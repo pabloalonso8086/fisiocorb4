@@ -90,4 +90,4 @@ pnpm run deploy   # publicar a Cloudflare
 - [ ] Ressenyes: a la portada hi ha un comentari `<!-- AQUÍ: widget de ressenyes… -->` (a `src/views/Inici.astro`) per posar-hi el widget de Google si es vol.
 - [ ] Revisar que l'horari, la zona i els preus de la fitxa de Google coincideixin amb el web.
 - [ ] Exportar de Search Console les adreces antigues amb visites i afegir-les a `scripts/urls-web-antiga.txt` (els duplicats per data, `/2016/…`, ja es redirigeixen al blog).
-- [ ] Revisar els textos legals: la política de cookies (original) parla de Google Analytics i Twitter, però aquest web **no posa cookies** ni té cap eina de seguiment.
+- [x] Política de cookies revisada: el web només fa servir cookies tècniques i informa de les estadístiques anònimes (sense cookies) que pot recollir Cloudflare. L'avís de cookies és només informatiu. Si mai s'hi afegeix una eina amb cookies analítiques o de màrqueting, cal tornar a un avís amb consentiment.

@@ -101,3 +101,8 @@
 /2024/*  /blog/  301
 /2025/*  /blog/  301
 /2026/*  /blog/  301
+
+# Sitemaps antics (WordPress/Yoast i @astrojs/sitemap) -> sitemap nou
+/sitemap_index.xml /sitemap.xml 301
+/sitemap-index.xml /sitemap.xml 301
+/sitemap-0.xml /sitemap.xml 301

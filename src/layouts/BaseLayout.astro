@@ -5,6 +5,7 @@ import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import AvisCookies from "../components/AvisCookies.astro";
 import { negoci, type Lang } from "../i18n";
+import { retallaDescripcio } from "../lib/seo";
 
 interface Props {
   lang: Lang;
@@ -20,10 +21,11 @@ interface Props {
   /** false si la pàgina no té traducció a l'altre idioma (llavors només s'indica el seu propi hreflang) */
   hreflangPair?: boolean;
 }
-const { lang, title, description, alternates, actiu, image = "/img/fisioterapeuta-valoracio-genoll.webp", ogType = "website", jsonld = [], noindex = false, hreflangPair = true } = Astro.props;
+const { lang, title, description: descripcioCompleta, alternates, actiu, image = "/img/fisioterapeuta-valoracio-genoll.webp", ogType = "website", jsonld = [], noindex = false, hreflangPair = true } = Astro.props;
 const site = Astro.site!.toString().replace(/\/$/, "");
 const canonical = site + alternates[lang];
 const ogImage = image.startsWith("http") ? image : site + image;
+const description = retallaDescripcio(descripcioCompleta);
 ---
 <!doctype html>
 <html lang={lang}>
@@ -49,12 +51,13 @@ const ogImage = image.startsWith("http") ? image : site + image;
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#F7F6F6" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preload" href="/fonts/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/nunito-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
     {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
     <script is:inline>document.documentElement.classList.add("js");</script>
     <ClientRouter fallback="swap" />

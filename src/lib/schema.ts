@@ -5,10 +5,22 @@ export function localBusiness(lang: Lang) {
   return {
     "@context": "https://schema.org",
     "@type": "Physiotherapy",
+    "@id": `${negoci.url}/#negoci`,
     name: negoci.nom,
     url: negoci.url + route("inici", lang),
     telephone: negoci.telefon,
     image: negoci.url + negoci.logo,
+    logo: negoci.url + negoci.logo,
+    // La consulta és a Bellpuig; l'adreça exacta no es publica (s'envia en confirmar la cita).
+    // Ha de coincidir amb la fitxa de Google Business Profile.
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Bellpuig",
+      postalCode: "25250",
+      addressRegion: "Lleida",
+      addressCountry: "ES",
+    },
+    sameAs: ["https://www.instagram.com/fisiocorb/"],
     priceRange: negoci.preus,
     inLanguage: lang === "ca" ? "ca-ES" : "es-ES",
     areaServed: negoci.zonaServei,

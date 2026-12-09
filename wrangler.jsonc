@@ -1,12 +1,9 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
+  // Projecte de Cloudflare Pages: web estàtica generada per Astro a dist/.
+  // Pages ja gestiona per defecte la barra final de les adreces i serveix dist/404.html quan una pàgina no existeix.
+  // Les previsualitzacions de cada branca les crea Pages automàticament.
   "name": "fisiocorb",
   "compatibility_date": "2026-11-01",
-  "assets": {
-    "directory": "dist",
-    "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page"
-  },
-  // Necessari perquè Cloudflare pugui crear previsualitzacions de les branques (wrangler preview)
-  "previews": {}
+  "pages_build_output_dir": "./dist"
 }

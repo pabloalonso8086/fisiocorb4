@@ -6,8 +6,8 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build && node scripts/check-redirects.mjs",
-    "preview": "pnpm build && wrangler dev",
-    "deploy": "pnpm build && wrangler deploy",
+    "preview": "pnpm build && wrangler pages dev",
+    "deploy": "pnpm build && wrangler pages deploy",
     "astro": "astro"
   },
   "dependencies": {

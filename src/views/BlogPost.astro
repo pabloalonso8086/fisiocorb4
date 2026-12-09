@@ -6,6 +6,7 @@ import Arrow from "../components/Arrow.astro";
 import { useT, negoci, type Lang } from "../i18n";
 import { formatDate, type Post } from "../lib/blog";
 import { blogPosting } from "../lib/schema";
+import { titolAmbMarca } from "../lib/seo";
 
 interface Props { lang: Lang; post: Post; alternates: { ca: string; es: string }; hasTranslation: boolean }
 const { lang, post, alternates, hasTranslation } = Astro.props;
@@ -15,7 +16,7 @@ const d = post.data;
 ---
 <BaseLayout
   lang={lang}
-  title={`${d.titol} | ${negoci.nom}`}
+  title={titolAmbMarca(d.titol, negoci.nom)}
   description={d.descripcio}
   alternates={alternates}
   actiu="blog"

@@ -3,6 +3,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import Button from "../components/Button.astro";
 import Bar from "../components/Bar.astro";
 import { useT, negoci, type Lang } from "../i18n";
+import { localBusiness } from "../lib/schema";
 
 interface Props { lang: Lang; alternates: { ca: string; es: string } }
 const { lang, alternates } = Astro.props;
@@ -17,7 +18,7 @@ const onIQuan = [
   { titol: t("consulta.onIQuan.comTitol"), text: t("consulta.onIQuan.com"), color: "blau" as const },
 ];
 ---
-<BaseLayout lang={lang} title={t("consulta.seo.titol")} description={t("consulta.seo.descripcio")} alternates={alternates} actiu="consulta">
+<BaseLayout lang={lang} title={t("consulta.seo.titol")} description={t("consulta.seo.descripcio")} alternates={alternates} actiu="consulta" jsonld={[localBusiness(lang)]}>
   <!-- HERO -->
   <section id="bellpuig" class="hero-fons mx-auto flex max-w-site flex-wrap lg:flex-nowrap items-stretch">
     <!-- Fons «ambient» (escriptori): la mateixa foto, molt desenfocada i al 25 %, a tot l\'ample -->
